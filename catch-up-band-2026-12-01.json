@@ -1,0 +1,699 @@
+{
+  "date": "2026-12-01",
+  "lookback_days": 10,
+  "leaders": [
+    {
+      "ticker": "SZ301141",
+      "name": "中科磁业",
+      "pct": 20,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ300984",
+      "name": "金沃股份",
+      "pct": 19.99,
+      "concepts": [
+        "人形机器人",
+        "机器人"
+      ]
+    },
+    {
+      "ticker": "SZ300127",
+      "name": "银河磁体",
+      "pct": 19.26,
+      "concepts": []
+    },
+    {
+      "ticker": "SH688077",
+      "name": "大地熊",
+      "pct": 17.38,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ300485",
+      "name": "赛升药业",
+      "pct": 14.9,
+      "concepts": [
+        "创新药"
+      ]
+    },
+    {
+      "ticker": "SZ300748",
+      "name": "金力永磁",
+      "pct": 14.56,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ301622",
+      "name": "英思特",
+      "pct": 14.24,
+      "concepts": [
+        "小金属"
+      ]
+    },
+    {
+      "ticker": "SZ300066",
+      "name": "三川智慧",
+      "pct": 11.17,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ300568",
+      "name": "星源材质",
+      "pct": 11.17,
+      "concepts": [
+        "半导体设备",
+        "半导体",
+        "电子"
+      ]
+    },
+    {
+      "ticker": "SZ300353",
+      "name": "东土科技",
+      "pct": 10.87,
+      "concepts": [
+        "人形机器人",
+        "机器人"
+      ]
+    },
+    {
+      "ticker": "SZ000002",
+      "name": "万  科Ａ",
+      "pct": 10.14,
+      "concepts": [
+        "房地产"
+      ]
+    },
+    {
+      "ticker": "SH600165",
+      "name": "ST宁科",
+      "pct": 10.11,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ002742",
+      "name": "冀衡医药",
+      "pct": 10.09,
+      "concepts": [
+        "创新药"
+      ]
+    },
+    {
+      "ticker": "SZ000525",
+      "name": "红太阳",
+      "pct": 10.05,
+      "concepts": []
+    },
+    {
+      "ticker": "SH600505",
+      "name": "西昌电力",
+      "pct": 10.05,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ000766",
+      "name": "通化金马",
+      "pct": 10.03,
+      "concepts": [
+        "化学制药",
+        "创新药"
+      ]
+    },
+    {
+      "ticker": "SZ002585",
+      "name": "双星新材",
+      "pct": 10.03,
+      "concepts": [
+        "MLCC"
+      ]
+    },
+    {
+      "ticker": "SH603739",
+      "name": "蔚蓝生物",
+      "pct": 10.02,
+      "concepts": []
+    },
+    {
+      "ticker": "SH600111",
+      "name": "北方稀土",
+      "pct": 10.01,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ002281",
+      "name": "光迅科技",
+      "pct": 10,
+      "concepts": [
+        "CPO",
+        "通信"
+      ]
+    },
+    {
+      "ticker": "SH600130",
+      "name": "波导股份",
+      "pct": 10,
+      "concepts": [
+        "消费电子",
+        "MLCC",
+        "电子"
+      ]
+    },
+    {
+      "ticker": "SH600259",
+      "name": "中稀有色",
+      "pct": 10,
+      "concepts": [
+        "小金属"
+      ]
+    },
+    {
+      "ticker": "SH600366",
+      "name": "宁波韵升",
+      "pct": 10,
+      "concepts": []
+    },
+    {
+      "ticker": "SH600392",
+      "name": "盛和资源",
+      "pct": 10,
+      "concepts": [
+        "小金属"
+      ]
+    },
+    {
+      "ticker": "SH603009",
+      "name": "北特科技",
+      "pct": 10,
+      "concepts": [
+        "人形机器人",
+        "机器人"
+      ]
+    },
+    {
+      "ticker": "SZ000504",
+      "name": "南华生物",
+      "pct": 9.99,
+      "concepts": [
+        "创新药"
+      ]
+    },
+    {
+      "ticker": "SZ000831",
+      "name": "中国稀土",
+      "pct": 9.99,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ002900",
+      "name": "哈三联",
+      "pct": 9.99,
+      "concepts": [
+        "化学制药",
+        "创新药"
+      ]
+    },
+    {
+      "ticker": "SH603072",
+      "name": "天和磁材",
+      "pct": 9.99,
+      "concepts": [
+        "低空经济"
+      ]
+    },
+    {
+      "ticker": "SZ003029",
+      "name": "吉大正元",
+      "pct": 9.98,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ002165",
+      "name": "红 宝 丽",
+      "pct": 9.94,
+      "concepts": []
+    }
+  ],
+  "hot_concepts": [
+    {
+      "concept": "算力",
+      "leader_count": 142,
+      "active_days": 9,
+      "heat_score": 1278,
+      "leaders": []
+    },
+    {
+      "concept": "半导体",
+      "leader_count": 89,
+      "active_days": 9,
+      "heat_score": 801,
+      "leaders": [
+        {
+          "ticker": "SZ300568",
+          "name": "星源材质",
+          "pct": 11.17,
+          "concepts": [
+            "半导体设备",
+            "半导体",
+            "电子"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "AI",
+      "leader_count": 78,
+      "active_days": 7,
+      "heat_score": 546,
+      "leaders": []
+    },
+    {
+      "concept": "机器人",
+      "leader_count": 75,
+      "active_days": 7,
+      "heat_score": 525,
+      "leaders": [
+        {
+          "ticker": "SZ300984",
+          "name": "金沃股份",
+          "pct": 19.99,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        },
+        {
+          "ticker": "SZ300353",
+          "name": "东土科技",
+          "pct": 10.87,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        },
+        {
+          "ticker": "SH603009",
+          "name": "北特科技",
+          "pct": 10,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "电子",
+      "leader_count": 42,
+      "active_days": 10,
+      "heat_score": 420,
+      "leaders": [
+        {
+          "ticker": "SZ300568",
+          "name": "星源材质",
+          "pct": 11.17,
+          "concepts": [
+            "半导体设备",
+            "半导体",
+            "电子"
+          ]
+        },
+        {
+          "ticker": "SH600130",
+          "name": "波导股份",
+          "pct": 10,
+          "concepts": [
+            "消费电子",
+            "MLCC",
+            "电子"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "人形机器人",
+      "leader_count": 70,
+      "active_days": 5,
+      "heat_score": 350,
+      "leaders": [
+        {
+          "ticker": "SZ300984",
+          "name": "金沃股份",
+          "pct": 19.99,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        },
+        {
+          "ticker": "SZ300353",
+          "name": "东土科技",
+          "pct": 10.87,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        },
+        {
+          "ticker": "SH603009",
+          "name": "北特科技",
+          "pct": 10,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "半导体设备",
+      "leader_count": 45,
+      "active_days": 6,
+      "heat_score": 270,
+      "leaders": [
+        {
+          "ticker": "SZ300568",
+          "name": "星源材质",
+          "pct": 11.17,
+          "concepts": [
+            "半导体设备",
+            "半导体",
+            "电子"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "PCB",
+      "leader_count": 29,
+      "active_days": 7,
+      "heat_score": 203,
+      "leaders": []
+    },
+    {
+      "concept": "先进封装",
+      "leader_count": 30,
+      "active_days": 6,
+      "heat_score": 180,
+      "leaders": []
+    },
+    {
+      "concept": "通信",
+      "leader_count": 25,
+      "active_days": 6,
+      "heat_score": 150,
+      "leaders": [
+        {
+          "ticker": "SZ002281",
+          "name": "光迅科技",
+          "pct": 10,
+          "concepts": [
+            "CPO",
+            "通信"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "汽车零部件",
+      "leader_count": 17,
+      "active_days": 5,
+      "heat_score": 85,
+      "leaders": []
+    },
+    {
+      "concept": "CPO",
+      "leader_count": 21,
+      "active_days": 3,
+      "heat_score": 63,
+      "leaders": [
+        {
+          "ticker": "SZ002281",
+          "name": "光迅科技",
+          "pct": 10,
+          "concepts": [
+            "CPO",
+            "通信"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "消费电子",
+      "leader_count": 8,
+      "active_days": 5,
+      "heat_score": 40,
+      "leaders": [
+        {
+          "ticker": "SH600130",
+          "name": "波导股份",
+          "pct": 10,
+          "concepts": [
+            "消费电子",
+            "MLCC",
+            "电子"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "元件",
+      "leader_count": 5,
+      "active_days": 5,
+      "heat_score": 25,
+      "leaders": []
+    },
+    {
+      "concept": "电子化学品",
+      "leader_count": 7,
+      "active_days": 3,
+      "heat_score": 21,
+      "leaders": []
+    },
+    {
+      "concept": "光学光电子",
+      "leader_count": 5,
+      "active_days": 4,
+      "heat_score": 20,
+      "leaders": []
+    },
+    {
+      "concept": "新能源",
+      "leader_count": 4,
+      "active_days": 4,
+      "heat_score": 16,
+      "leaders": []
+    },
+    {
+      "concept": "HBM",
+      "leader_count": 8,
+      "active_days": 2,
+      "heat_score": 16,
+      "leaders": []
+    },
+    {
+      "concept": "军工",
+      "leader_count": 5,
+      "active_days": 3,
+      "heat_score": 15,
+      "leaders": []
+    },
+    {
+      "concept": "MLCC",
+      "leader_count": 5,
+      "active_days": 3,
+      "heat_score": 15,
+      "leaders": [
+        {
+          "ticker": "SZ002585",
+          "name": "双星新材",
+          "pct": 10.03,
+          "concepts": [
+            "MLCC"
+          ]
+        },
+        {
+          "ticker": "SH600130",
+          "name": "波导股份",
+          "pct": 10,
+          "concepts": [
+            "消费电子",
+            "MLCC",
+            "电子"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "液冷",
+      "leader_count": 6,
+      "active_days": 2,
+      "heat_score": 12,
+      "leaders": []
+    },
+    {
+      "concept": "专用设备",
+      "leader_count": 4,
+      "active_days": 3,
+      "heat_score": 12,
+      "leaders": []
+    },
+    {
+      "concept": "光模块",
+      "leader_count": 6,
+      "active_days": 2,
+      "heat_score": 12,
+      "leaders": []
+    },
+    {
+      "concept": "创新药",
+      "leader_count": 6,
+      "active_days": 2,
+      "heat_score": 12,
+      "leaders": [
+        {
+          "ticker": "SZ300485",
+          "name": "赛升药业",
+          "pct": 14.9,
+          "concepts": [
+            "创新药"
+          ]
+        },
+        {
+          "ticker": "SZ002742",
+          "name": "冀衡医药",
+          "pct": 10.09,
+          "concepts": [
+            "创新药"
+          ]
+        },
+        {
+          "ticker": "SZ000766",
+          "name": "通化金马",
+          "pct": 10.03,
+          "concepts": [
+            "化学制药",
+            "创新药"
+          ]
+        },
+        {
+          "ticker": "SZ000504",
+          "name": "南华生物",
+          "pct": 9.99,
+          "concepts": [
+            "创新药"
+          ]
+        },
+        {
+          "ticker": "SZ002900",
+          "name": "哈三联",
+          "pct": 9.99,
+          "concepts": [
+            "化学制药",
+            "创新药"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "计算机",
+      "leader_count": 4,
+      "active_days": 2,
+      "heat_score": 8,
+      "leaders": []
+    },
+    {
+      "concept": "光伏",
+      "leader_count": 4,
+      "active_days": 2,
+      "heat_score": 8,
+      "leaders": []
+    },
+    {
+      "concept": "自动化设备",
+      "leader_count": 3,
+      "active_days": 2,
+      "heat_score": 6,
+      "leaders": []
+    },
+    {
+      "concept": "固态电池",
+      "leader_count": 3,
+      "active_days": 2,
+      "heat_score": 6,
+      "leaders": []
+    },
+    {
+      "concept": "存储芯片",
+      "leader_count": 2,
+      "active_days": 2,
+      "heat_score": 4,
+      "leaders": []
+    },
+    {
+      "concept": "半导体材料",
+      "leader_count": 2,
+      "active_days": 2,
+      "heat_score": 4,
+      "leaders": []
+    },
+    {
+      "concept": "小金属",
+      "leader_count": 3,
+      "active_days": 1,
+      "heat_score": 3,
+      "leaders": [
+        {
+          "ticker": "SZ301622",
+          "name": "英思特",
+          "pct": 14.24,
+          "concepts": [
+            "小金属"
+          ]
+        },
+        {
+          "ticker": "SH600259",
+          "name": "中稀有色",
+          "pct": 10,
+          "concepts": [
+            "小金属"
+          ]
+        },
+        {
+          "ticker": "SH600392",
+          "name": "盛和资源",
+          "pct": 10,
+          "concepts": [
+            "小金属"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "化学制药",
+      "leader_count": 2,
+      "active_days": 1,
+      "heat_score": 2,
+      "leaders": [
+        {
+          "ticker": "SZ000766",
+          "name": "通化金马",
+          "pct": 10.03,
+          "concepts": [
+            "化学制药",
+            "创新药"
+          ]
+        },
+        {
+          "ticker": "SZ002900",
+          "name": "哈三联",
+          "pct": 9.99,
+          "concepts": [
+            "化学制药",
+            "创新药"
+          ]
+        }
+      ]
+    }
+  ],
+  "catchup_candidates": []
+}
