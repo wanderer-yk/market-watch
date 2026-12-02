@@ -1,0 +1,1132 @@
+{
+  "date": "2026-12-02",
+  "lookback_days": 10,
+  "leaders": [
+    {
+      "ticker": "SZ300541",
+      "name": "先进数通",
+      "pct": 20,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SZ300921",
+      "name": "南凌科技",
+      "pct": 20,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH688636",
+      "name": "智明达",
+      "pct": 20,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH688020",
+      "name": "方邦股份",
+      "pct": 19.99,
+      "concepts": [
+        "PCB",
+        "电子",
+        "AI"
+      ]
+    },
+    {
+      "ticker": "SH688030",
+      "name": "山石网科",
+      "pct": 19.97,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH688629",
+      "name": "华丰科技",
+      "pct": 15.94,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SZ300053",
+      "name": "航宇微",
+      "pct": 15.29,
+      "concepts": [
+        "商业航天",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH688023",
+      "name": "安恒信息",
+      "pct": 14.87,
+      "concepts": []
+    },
+    {
+      "ticker": "SH688456",
+      "name": "有研粉材",
+      "pct": 14.02,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SZ300166",
+      "name": "东方国信",
+      "pct": 13.84,
+      "concepts": [
+        "AI",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SZ300102",
+      "name": "乾照光电",
+      "pct": 13.55,
+      "concepts": [
+        "半导体材料",
+        "半导体",
+        "CPO",
+        "通信",
+        "AI",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH688519",
+      "name": "南亚新材",
+      "pct": 12.34,
+      "concepts": [
+        "PCB",
+        "AI"
+      ]
+    },
+    {
+      "ticker": "SZ300579",
+      "name": "数字认证",
+      "pct": 10.53,
+      "concepts": []
+    },
+    {
+      "ticker": "SH600728",
+      "name": "佳都科技",
+      "pct": 10.12,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH600130",
+      "name": "波导股份",
+      "pct": 10.1,
+      "concepts": [
+        "半导体材料",
+        "消费电子",
+        "MLCC",
+        "半导体",
+        "PCB",
+        "电子"
+      ]
+    },
+    {
+      "ticker": "SZ000536",
+      "name": "华映科技",
+      "pct": 10.07,
+      "concepts": [
+        "半导体材料",
+        "半导体",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH600601",
+      "name": "方正科技",
+      "pct": 10.06,
+      "concepts": [
+        "PCB",
+        "元件",
+        "AI"
+      ]
+    },
+    {
+      "ticker": "SZ300210",
+      "name": "森远股份",
+      "pct": 10.05,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SZ002331",
+      "name": "皖通科技",
+      "pct": 10.03,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH603232",
+      "name": "格尔软件",
+      "pct": 10.03,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ000860",
+      "name": "顺鑫农业",
+      "pct": 10.02,
+      "concepts": [
+        "白酒"
+      ]
+    },
+    {
+      "ticker": "SZ002439",
+      "name": "启明星辰",
+      "pct": 10.02,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH603881",
+      "name": "数据港",
+      "pct": 10.02,
+      "concepts": [
+        "AI",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH603011",
+      "name": "合锻智能",
+      "pct": 10.01,
+      "concepts": [
+        "AI"
+      ]
+    },
+    {
+      "ticker": "SZ000034",
+      "name": "神州数码",
+      "pct": 10,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SZ000988",
+      "name": "华工科技",
+      "pct": 10,
+      "concepts": [
+        "CPO",
+        "光模块",
+        "AI",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SZ002261",
+      "name": "拓维信息",
+      "pct": 10,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SZ002792",
+      "name": "通宇通讯",
+      "pct": 10,
+      "concepts": [
+        "CPO",
+        "AI"
+      ]
+    },
+    {
+      "ticker": "SH600410",
+      "name": "华胜天成",
+      "pct": 10,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SZ002026",
+      "name": "山东威达",
+      "pct": 9.99,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ002527",
+      "name": "新时达",
+      "pct": 9.99,
+      "concepts": []
+    },
+    {
+      "ticker": "SH603496",
+      "name": "恒为科技",
+      "pct": 9.99,
+      "concepts": [
+        "AI",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH603583",
+      "name": "捷昌驱动",
+      "pct": 9.99,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ000409",
+      "name": "云鼎科技",
+      "pct": 9.98,
+      "concepts": [
+        "AI",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SZ000525",
+      "name": "红太阳",
+      "pct": 9.98,
+      "concepts": []
+    },
+    {
+      "ticker": "SH603887",
+      "name": "城地香江",
+      "pct": 9.98,
+      "concepts": [
+        "AI",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH600198",
+      "name": "大唐电信",
+      "pct": 9.97,
+      "concepts": [
+        "半导体",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH600839",
+      "name": "四川长虹",
+      "pct": 9.97,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH603109",
+      "name": "神驰机电",
+      "pct": 9.97,
+      "concepts": []
+    }
+  ],
+  "hot_concepts": [
+    {
+      "concept": "算力",
+      "leader_count": 164,
+      "active_days": 9,
+      "heat_score": 1476,
+      "leaders": [
+        {
+          "ticker": "SZ300541",
+          "name": "先进数通",
+          "pct": 20,
+          "concepts": [
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ300921",
+          "name": "南凌科技",
+          "pct": 20,
+          "concepts": [
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH688636",
+          "name": "智明达",
+          "pct": 20,
+          "concepts": [
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH688030",
+          "name": "山石网科",
+          "pct": 19.97,
+          "concepts": [
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH688629",
+          "name": "华丰科技",
+          "pct": 15.94,
+          "concepts": [
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ300053",
+          "name": "航宇微",
+          "pct": 15.29,
+          "concepts": [
+            "商业航天",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH688456",
+          "name": "有研粉材",
+          "pct": 14.02,
+          "concepts": [
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ300166",
+          "name": "东方国信",
+          "pct": 13.84,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ300102",
+          "name": "乾照光电",
+          "pct": 13.55,
+          "concepts": [
+            "半导体材料",
+            "半导体",
+            "CPO",
+            "通信",
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH600728",
+          "name": "佳都科技",
+          "pct": 10.12,
+          "concepts": [
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ000536",
+          "name": "华映科技",
+          "pct": 10.07,
+          "concepts": [
+            "半导体材料",
+            "半导体",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ300210",
+          "name": "森远股份",
+          "pct": 10.05,
+          "concepts": [
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ002331",
+          "name": "皖通科技",
+          "pct": 10.03,
+          "concepts": [
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ002439",
+          "name": "启明星辰",
+          "pct": 10.02,
+          "concepts": [
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH603881",
+          "name": "数据港",
+          "pct": 10.02,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ000034",
+          "name": "神州数码",
+          "pct": 10,
+          "concepts": [
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ000988",
+          "name": "华工科技",
+          "pct": 10,
+          "concepts": [
+            "CPO",
+            "光模块",
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ002261",
+          "name": "拓维信息",
+          "pct": 10,
+          "concepts": [
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH600410",
+          "name": "华胜天成",
+          "pct": 10,
+          "concepts": [
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH603496",
+          "name": "恒为科技",
+          "pct": 9.99,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ000409",
+          "name": "云鼎科技",
+          "pct": 9.98,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH603887",
+          "name": "城地香江",
+          "pct": 9.98,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH600198",
+          "name": "大唐电信",
+          "pct": 9.97,
+          "concepts": [
+            "半导体",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH600839",
+          "name": "四川长虹",
+          "pct": 9.97,
+          "concepts": [
+            "算力"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "半导体",
+      "leader_count": 83,
+      "active_days": 9,
+      "heat_score": 747,
+      "leaders": [
+        {
+          "ticker": "SZ300102",
+          "name": "乾照光电",
+          "pct": 13.55,
+          "concepts": [
+            "半导体材料",
+            "半导体",
+            "CPO",
+            "通信",
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH600130",
+          "name": "波导股份",
+          "pct": 10.1,
+          "concepts": [
+            "半导体材料",
+            "消费电子",
+            "MLCC",
+            "半导体",
+            "PCB",
+            "电子"
+          ]
+        },
+        {
+          "ticker": "SZ000536",
+          "name": "华映科技",
+          "pct": 10.07,
+          "concepts": [
+            "半导体材料",
+            "半导体",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH600198",
+          "name": "大唐电信",
+          "pct": 9.97,
+          "concepts": [
+            "半导体",
+            "算力"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "AI",
+      "leader_count": 89,
+      "active_days": 7,
+      "heat_score": 623,
+      "leaders": [
+        {
+          "ticker": "SH688020",
+          "name": "方邦股份",
+          "pct": 19.99,
+          "concepts": [
+            "PCB",
+            "电子",
+            "AI"
+          ]
+        },
+        {
+          "ticker": "SZ300166",
+          "name": "东方国信",
+          "pct": 13.84,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ300102",
+          "name": "乾照光电",
+          "pct": 13.55,
+          "concepts": [
+            "半导体材料",
+            "半导体",
+            "CPO",
+            "通信",
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH688519",
+          "name": "南亚新材",
+          "pct": 12.34,
+          "concepts": [
+            "PCB",
+            "AI"
+          ]
+        },
+        {
+          "ticker": "SH600601",
+          "name": "方正科技",
+          "pct": 10.06,
+          "concepts": [
+            "PCB",
+            "元件",
+            "AI"
+          ]
+        },
+        {
+          "ticker": "SH603881",
+          "name": "数据港",
+          "pct": 10.02,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH603011",
+          "name": "合锻智能",
+          "pct": 10.01,
+          "concepts": [
+            "AI"
+          ]
+        },
+        {
+          "ticker": "SZ000988",
+          "name": "华工科技",
+          "pct": 10,
+          "concepts": [
+            "CPO",
+            "光模块",
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ002792",
+          "name": "通宇通讯",
+          "pct": 10,
+          "concepts": [
+            "CPO",
+            "AI"
+          ]
+        },
+        {
+          "ticker": "SH603496",
+          "name": "恒为科技",
+          "pct": 9.99,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ000409",
+          "name": "云鼎科技",
+          "pct": 9.98,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH603887",
+          "name": "城地香江",
+          "pct": 9.98,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "机器人",
+      "leader_count": 75,
+      "active_days": 7,
+      "heat_score": 525,
+      "leaders": []
+    },
+    {
+      "concept": "电子",
+      "leader_count": 41,
+      "active_days": 10,
+      "heat_score": 410,
+      "leaders": [
+        {
+          "ticker": "SH688020",
+          "name": "方邦股份",
+          "pct": 19.99,
+          "concepts": [
+            "PCB",
+            "电子",
+            "AI"
+          ]
+        },
+        {
+          "ticker": "SH600130",
+          "name": "波导股份",
+          "pct": 10.1,
+          "concepts": [
+            "半导体材料",
+            "消费电子",
+            "MLCC",
+            "半导体",
+            "PCB",
+            "电子"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "人形机器人",
+      "leader_count": 70,
+      "active_days": 5,
+      "heat_score": 350,
+      "leaders": []
+    },
+    {
+      "concept": "PCB",
+      "leader_count": 33,
+      "active_days": 8,
+      "heat_score": 264,
+      "leaders": [
+        {
+          "ticker": "SH688020",
+          "name": "方邦股份",
+          "pct": 19.99,
+          "concepts": [
+            "PCB",
+            "电子",
+            "AI"
+          ]
+        },
+        {
+          "ticker": "SH688519",
+          "name": "南亚新材",
+          "pct": 12.34,
+          "concepts": [
+            "PCB",
+            "AI"
+          ]
+        },
+        {
+          "ticker": "SH600130",
+          "name": "波导股份",
+          "pct": 10.1,
+          "concepts": [
+            "半导体材料",
+            "消费电子",
+            "MLCC",
+            "半导体",
+            "PCB",
+            "电子"
+          ]
+        },
+        {
+          "ticker": "SH600601",
+          "name": "方正科技",
+          "pct": 10.06,
+          "concepts": [
+            "PCB",
+            "元件",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "通信",
+      "leader_count": 26,
+      "active_days": 7,
+      "heat_score": 182,
+      "leaders": [
+        {
+          "ticker": "SZ300102",
+          "name": "乾照光电",
+          "pct": 13.55,
+          "concepts": [
+            "半导体材料",
+            "半导体",
+            "CPO",
+            "通信",
+            "AI",
+            "算力"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "半导体设备",
+      "leader_count": 36,
+      "active_days": 5,
+      "heat_score": 180,
+      "leaders": []
+    },
+    {
+      "concept": "先进封装",
+      "leader_count": 30,
+      "active_days": 6,
+      "heat_score": 180,
+      "leaders": []
+    },
+    {
+      "concept": "CPO",
+      "leader_count": 24,
+      "active_days": 4,
+      "heat_score": 96,
+      "leaders": [
+        {
+          "ticker": "SZ300102",
+          "name": "乾照光电",
+          "pct": 13.55,
+          "concepts": [
+            "半导体材料",
+            "半导体",
+            "CPO",
+            "通信",
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ000988",
+          "name": "华工科技",
+          "pct": 10,
+          "concepts": [
+            "CPO",
+            "光模块",
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ002792",
+          "name": "通宇通讯",
+          "pct": 10,
+          "concepts": [
+            "CPO",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "汽车零部件",
+      "leader_count": 17,
+      "active_days": 5,
+      "heat_score": 85,
+      "leaders": []
+    },
+    {
+      "concept": "消费电子",
+      "leader_count": 8,
+      "active_days": 5,
+      "heat_score": 40,
+      "leaders": [
+        {
+          "ticker": "SH600130",
+          "name": "波导股份",
+          "pct": 10.1,
+          "concepts": [
+            "半导体材料",
+            "消费电子",
+            "MLCC",
+            "半导体",
+            "PCB",
+            "电子"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "元件",
+      "leader_count": 6,
+      "active_days": 6,
+      "heat_score": 36,
+      "leaders": [
+        {
+          "ticker": "SH600601",
+          "name": "方正科技",
+          "pct": 10.06,
+          "concepts": [
+            "PCB",
+            "元件",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "MLCC",
+      "leader_count": 6,
+      "active_days": 4,
+      "heat_score": 24,
+      "leaders": [
+        {
+          "ticker": "SH600130",
+          "name": "波导股份",
+          "pct": 10.1,
+          "concepts": [
+            "半导体材料",
+            "消费电子",
+            "MLCC",
+            "半导体",
+            "PCB",
+            "电子"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "光模块",
+      "leader_count": 7,
+      "active_days": 3,
+      "heat_score": 21,
+      "leaders": [
+        {
+          "ticker": "SZ000988",
+          "name": "华工科技",
+          "pct": 10,
+          "concepts": [
+            "CPO",
+            "光模块",
+            "AI",
+            "算力"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "光学光电子",
+      "leader_count": 5,
+      "active_days": 4,
+      "heat_score": 20,
+      "leaders": []
+    },
+    {
+      "concept": "新能源",
+      "leader_count": 4,
+      "active_days": 4,
+      "heat_score": 16,
+      "leaders": []
+    },
+    {
+      "concept": "HBM",
+      "leader_count": 8,
+      "active_days": 2,
+      "heat_score": 16,
+      "leaders": []
+    },
+    {
+      "concept": "军工",
+      "leader_count": 5,
+      "active_days": 3,
+      "heat_score": 15,
+      "leaders": []
+    },
+    {
+      "concept": "半导体材料",
+      "leader_count": 5,
+      "active_days": 3,
+      "heat_score": 15,
+      "leaders": [
+        {
+          "ticker": "SZ300102",
+          "name": "乾照光电",
+          "pct": 13.55,
+          "concepts": [
+            "半导体材料",
+            "半导体",
+            "CPO",
+            "通信",
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH600130",
+          "name": "波导股份",
+          "pct": 10.1,
+          "concepts": [
+            "半导体材料",
+            "消费电子",
+            "MLCC",
+            "半导体",
+            "PCB",
+            "电子"
+          ]
+        },
+        {
+          "ticker": "SZ000536",
+          "name": "华映科技",
+          "pct": 10.07,
+          "concepts": [
+            "半导体材料",
+            "半导体",
+            "算力"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "液冷",
+      "leader_count": 6,
+      "active_days": 2,
+      "heat_score": 12,
+      "leaders": []
+    },
+    {
+      "concept": "专用设备",
+      "leader_count": 4,
+      "active_days": 3,
+      "heat_score": 12,
+      "leaders": []
+    },
+    {
+      "concept": "创新药",
+      "leader_count": 6,
+      "active_days": 2,
+      "heat_score": 12,
+      "leaders": []
+    },
+    {
+      "concept": "电子化学品",
+      "leader_count": 5,
+      "active_days": 2,
+      "heat_score": 10,
+      "leaders": []
+    },
+    {
+      "concept": "计算机",
+      "leader_count": 4,
+      "active_days": 2,
+      "heat_score": 8,
+      "leaders": []
+    },
+    {
+      "concept": "光伏",
+      "leader_count": 4,
+      "active_days": 2,
+      "heat_score": 8,
+      "leaders": []
+    },
+    {
+      "concept": "自动化设备",
+      "leader_count": 3,
+      "active_days": 2,
+      "heat_score": 6,
+      "leaders": []
+    },
+    {
+      "concept": "固态电池",
+      "leader_count": 3,
+      "active_days": 2,
+      "heat_score": 6,
+      "leaders": []
+    },
+    {
+      "concept": "存储芯片",
+      "leader_count": 2,
+      "active_days": 2,
+      "heat_score": 4,
+      "leaders": []
+    },
+    {
+      "concept": "小金属",
+      "leader_count": 3,
+      "active_days": 1,
+      "heat_score": 3,
+      "leaders": []
+    },
+    {
+      "concept": "化学制药",
+      "leader_count": 2,
+      "active_days": 1,
+      "heat_score": 2,
+      "leaders": []
+    }
+  ],
+  "catchup_candidates": []
+}
