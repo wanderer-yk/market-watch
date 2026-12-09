@@ -769,6 +769,13 @@
       "daily_candidates": 141,
       "universe": 5208,
       "ratio": 0
+    },
+    {
+      "date": "2026-12-09",
+      "candidates": 0,
+      "daily_candidates": 26,
+      "universe": 5208,
+      "ratio": 0
     }
   ]
 }
