@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-10",
+  "lookback_days": 10,
+  "leaders": [
+    {
+      "ticker": "SZ300859",
+      "name": "西域旅游",
+      "pct": 20.01,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ300075",
+      "name": "数字政通",
+      "pct": 13.51,
+      "concepts": [
+        "AI"
+      ]
+    },
+    {
+      "ticker": "SZ301120",
+      "name": "新特电气",
+      "pct": 11.52,
+      "concepts": [
+        "电网设备",
+        "AI",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH603027",
+      "name": "千禾味业",
+      "pct": 10.06,
+      "concepts": []
+    },
+    {
+      "ticker": "SH603191",
+      "name": "望变电气",
+      "pct": 10.04,
+      "concepts": [
+        "电网设备",
+        "AI",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SZ002104",
+      "name": "恒宝股份",
+      "pct": 10.03,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ002248",
+      "name": "华东数控",
+      "pct": 10.03,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ000799",
+      "name": "酒鬼酒",
+      "pct": 10.02,
+      "concepts": [
+        "白酒"
+      ]
+    },
+    {
+      "ticker": "SZ002354",
+      "name": "天娱数科",
+      "pct": 10.02,
+      "concepts": [
+        "证券",
+        "AI"
+      ]
+    },
+    {
+      "ticker": "SH600185",
+      "name": "珠免集团",
+      "pct": 10.02,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ002123",
+      "name": "梦网科技",
+      "pct": 10.01,
+      "concepts": [
+        "通信"
+      ]
+    },
+    {
+      "ticker": "SH603662",
+      "name": "柯力传感",
+      "pct": 10.01,
+      "concepts": [
+        "机器人"
+      ]
+    },
+    {
+      "ticker": "SZ003004",
+      "name": "声迅股份",
+      "pct": 10,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ002199",
+      "name": "东晶电子",
+      "pct": 9.99,
+      "concepts": [
+        "半导体",
+        "电子",
+        "元件"
+      ]
+    },
+    {
+      "ticker": "SH600702",
+      "name": "舍得酒业",
+      "pct": 9.99,
+      "concepts": [
+        "白酒"
+      ]
+    },
+    {
+      "ticker": "SZ000668",
+      "name": "荣丰控股",
+      "pct": 9.98,
+      "concepts": [
+        "房地产"
+      ]
+    },
+    {
+      "ticker": "SZ000888",
+      "name": "峨眉山Ａ",
+      "pct": 9.98,
+      "concepts": []
+    },
+    {
+      "ticker": "SH600797",
+      "name": "浙大网新",
+      "pct": 9.97,
+      "concepts": [
+        "AI",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH603185",
+      "name": "弘元绿能",
+      "pct": 9.96,
+      "concepts": [
+        "光伏"
+      ]
+    },
+    {
+      "ticker": "SH600622",
+      "name": "光大嘉宝",
+      "pct": 9.94,
+      "concepts": []
+    }
+  ],
+  "hot_concepts": [
+    {
+      "concept": "算力",
+      "leader_count": 155,
+      "active_days": 10,
+      "heat_score": 1550,
+      "leaders": [
+        {
+          "ticker": "SZ301120",
+          "name": "新特电气",
+          "pct": 11.52,
+          "concepts": [
+            "电网设备",
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH603191",
+          "name": "望变电气",
+          "pct": 10.04,
+          "concepts": [
+            "电网设备",
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH600797",
+          "name": "浙大网新",
+          "pct": 9.97,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "半导体",
+      "leader_count": 83,
+      "active_days": 10,
+      "heat_score": 830,
+      "leaders": [
+        {
+          "ticker": "SZ002199",
+          "name": "东晶电子",
+          "pct": 9.99,
+          "concepts": [
+            "半导体",
+            "电子",
+            "元件"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "AI",
+      "leader_count": 72,
+      "active_days": 10,
+      "heat_score": 720,
+      "leaders": [
+        {
+          "ticker": "SZ300075",
+          "name": "数字政通",
+          "pct": 13.51,
+          "concepts": [
+            "AI"
+          ]
+        },
+        {
+          "ticker": "SZ301120",
+          "name": "新特电气",
+          "pct": 11.52,
+          "concepts": [
+            "电网设备",
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH603191",
+          "name": "望变电气",
+          "pct": 10.04,
+          "concepts": [
+            "电网设备",
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ002354",
+          "name": "天娱数科",
+          "pct": 10.02,
+          "concepts": [
+            "证券",
+            "AI"
+          ]
+        },
+        {
+          "ticker": "SH600797",
+          "name": "浙大网新",
+          "pct": 9.97,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "电子",
+      "leader_count": 41,
+      "active_days": 9,
+      "heat_score": 369,
+      "leaders": [
+        {
+          "ticker": "SZ002199",
+          "name": "东晶电子",
+          "pct": 9.99,
+          "concepts": [
+            "半导体",
+            "电子",
+            "元件"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "机器人",
+      "leader_count": 41,
+      "active_days": 7,
+      "heat_score": 287,
+      "leaders": [
+        {
+          "ticker": "SH603662",
+          "name": "柯力传感",
+          "pct": 10.01,
+          "concepts": [
+            "机器人"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "通信",
+      "leader_count": 28,
+      "active_days": 10,
+      "heat_score": 280,
+      "leaders": [
+        {
+          "ticker": "SZ002123",
+          "name": "梦网科技",
+          "pct": 10.01,
+          "concepts": [
+            "通信"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "人形机器人",
+      "leader_count": 36,
+      "active_days": 5,
+      "heat_score": 180,
+      "leaders": []
+    },
+    {
+      "concept": "半导体设备",
+      "leader_count": 35,
+      "active_days": 4,
+      "heat_score": 140,
+      "leaders": []
+    },
+    {
+      "concept": "先进封装",
+      "leader_count": 28,
+      "active_days": 4,
+      "heat_score": 112,
+      "leaders": []
+    },
+    {
+      "concept": "PCB",
+      "leader_count": 23,
+      "active_days": 4,
+      "heat_score": 92,
+      "leaders": []
+    },
+    {
+      "concept": "CPO",
+      "leader_count": 21,
+      "active_days": 3,
+      "heat_score": 63,
+      "leaders": []
+    },
+    {
+      "concept": "汽车零部件",
+      "leader_count": 13,
+      "active_days": 4,
+      "heat_score": 52,
+      "leaders": []
+    },
+    {
+      "concept": "光伏",
+      "leader_count": 7,
+      "active_days": 5,
+      "heat_score": 35,
+      "leaders": [
+        {
+          "ticker": "SH603185",
+          "name": "弘元绿能",
+          "pct": 9.96,
+          "concepts": [
+            "光伏"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "创新药",
+      "leader_count": 8,
+      "active_days": 4,
+      "heat_score": 32,
+      "leaders": []
+    },
+    {
+      "concept": "消费电子",
+      "leader_count": 7,
+      "active_days": 4,
+      "heat_score": 28,
+      "leaders": []
+    },
+    {
+      "concept": "元件",
+      "leader_count": 5,
+      "active_days": 5,
+      "heat_score": 25,
+      "leaders": [
+        {
+          "ticker": "SZ002199",
+          "name": "东晶电子",
+          "pct": 9.99,
+          "concepts": [
+            "半导体",
+            "电子",
+            "元件"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "MLCC",
+      "leader_count": 6,
+      "active_days": 4,
+      "heat_score": 24,
+      "leaders": []
+    },
+    {
+      "concept": "半导体材料",
+      "leader_count": 6,
+      "active_days": 4,
+      "heat_score": 24,
+      "leaders": []
+    },
+    {
+      "concept": "光模块",
+      "leader_count": 7,
+      "active_days": 3,
+      "heat_score": 21,
+      "leaders": []
+    },
+    {
+      "concept": "HBM",
+      "leader_count": 8,
+      "active_days": 2,
+      "heat_score": 16,
+      "leaders": []
+    },
+    {
+      "concept": "存储芯片",
+      "leader_count": 4,
+      "active_days": 4,
+      "heat_score": 16,
+      "leaders": []
+    },
+    {
+      "concept": "军工",
+      "leader_count": 6,
+      "active_days": 2,
+      "heat_score": 12,
+      "leaders": []
+    },
+    {
+      "concept": "电子化学品",
+      "leader_count": 5,
+      "active_days": 2,
+      "heat_score": 10,
+      "leaders": []
+    },
+    {
+      "concept": "商业航天",
+      "leader_count": 5,
+      "active_days": 2,
+      "heat_score": 10,
+      "leaders": []
+    },
+    {
+      "concept": "新能源",
+      "leader_count": 3,
+      "active_days": 3,
+      "heat_score": 9,
+      "leaders": []
+    },
+    {
+      "concept": "证券",
+      "leader_count": 3,
+      "active_days": 3,
+      "heat_score": 9,
+      "leaders": [
+        {
+          "ticker": "SZ002354",
+          "name": "天娱数科",
+          "pct": 10.02,
+          "concepts": [
+            "证券",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "光学光电子",
+      "leader_count": 3,
+      "active_days": 3,
+      "heat_score": 9,
+      "leaders": []
+    },
+    {
+      "concept": "房地产",
+      "leader_count": 3,
+      "active_days": 3,
+      "heat_score": 9,
+      "leaders": [
+        {
+          "ticker": "SZ000668",
+          "name": "荣丰控股",
+          "pct": 9.98,
+          "concepts": [
+            "房地产"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "计算机",
+      "leader_count": 4,
+      "active_days": 2,
+      "heat_score": 8,
+      "leaders": []
+    },
+    {
+      "concept": "电网设备",
+      "leader_count": 4,
+      "active_days": 2,
+      "heat_score": 8,
+      "leaders": [
+        {
+          "ticker": "SZ301120",
+          "name": "新特电气",
+          "pct": 11.52,
+          "concepts": [
+            "电网设备",
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH603191",
+          "name": "望变电气",
+          "pct": 10.04,
+          "concepts": [
+            "电网设备",
+            "AI",
+            "算力"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "固态电池",
+      "leader_count": 3,
+      "active_days": 2,
+      "heat_score": 6,
+      "leaders": []
+    },
+    {
+      "concept": "白酒",
+      "leader_count": 3,
+      "active_days": 2,
+      "heat_score": 6,
+      "leaders": [
+        {
+          "ticker": "SZ000799",
+          "name": "酒鬼酒",
+          "pct": 10.02,
+          "concepts": [
+            "白酒"
+          ]
+        },
+        {
+          "ticker": "SH600702",
+          "name": "舍得酒业",
+          "pct": 9.99,
+          "concepts": [
+            "白酒"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "电子特气",
+      "leader_count": 6,
+      "active_days": 1,
+      "heat_score": 6,
+      "leaders": []
+    },
+    {
+      "concept": "液冷",
+      "leader_count": 4,
+      "active_days": 1,
+      "heat_score": 4,
+      "leaders": []
+    },
+    {
+      "concept": "小金属",
+      "leader_count": 3,
+      "active_days": 1,
+      "heat_score": 3,
+      "leaders": []
+    },
+    {
+      "concept": "化学制药",
+      "leader_count": 2,
+      "active_days": 1,
+      "heat_score": 2,
+      "leaders": []
+    },
+    {
+      "concept": "汽车整车",
+      "leader_count": 2,
+      "active_days": 1,
+      "heat_score": 2,
+      "leaders": []
+    }
+  ],
+  "catchup_candidates": []
+}
