@@ -1,0 +1,432 @@
+{
+  "date": "2026-12-11",
+  "lookback_days": 10,
+  "leaders": [
+    {
+      "ticker": "SZ300313",
+      "name": "天山生物",
+      "pct": 20,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ300766",
+      "name": "每日互动",
+      "pct": 20,
+      "concepts": [
+        "证券"
+      ]
+    },
+    {
+      "ticker": "SZ301187",
+      "name": "欧圣电气",
+      "pct": 11.86,
+      "concepts": []
+    },
+    {
+      "ticker": "SH600682",
+      "name": "南京新百",
+      "pct": 10.06,
+      "concepts": []
+    },
+    {
+      "ticker": "SH600571",
+      "name": "信雅达",
+      "pct": 10.05,
+      "concepts": []
+    },
+    {
+      "ticker": "SH600126",
+      "name": "杭钢股份",
+      "pct": 10.04,
+      "concepts": [
+        "钢铁"
+      ]
+    },
+    {
+      "ticker": "SH600396",
+      "name": "华电辽能",
+      "pct": 10.04,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ000818",
+      "name": "航锦科技",
+      "pct": 10.02,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH603191",
+      "name": "望变电气",
+      "pct": 10.02,
+      "concepts": [
+        "电网设备"
+      ]
+    },
+    {
+      "ticker": "SZ001221",
+      "name": "悍高集团",
+      "pct": 10.01,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ000409",
+      "name": "云鼎科技",
+      "pct": 10,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SZ002017",
+      "name": "东信和平",
+      "pct": 10,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ002432",
+      "name": "九安医疗",
+      "pct": 10,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ002599",
+      "name": "盛通股份",
+      "pct": 10,
+      "concepts": []
+    },
+    {
+      "ticker": "SH603991",
+      "name": "领先股份",
+      "pct": 10,
+      "concepts": []
+    },
+    {
+      "ticker": "SH603112",
+      "name": "华翔股份",
+      "pct": 9.99,
+      "concepts": []
+    },
+    {
+      "ticker": "SH603166",
+      "name": "福达股份",
+      "pct": 9.98,
+      "concepts": [
+        "汽车零部件"
+      ]
+    },
+    {
+      "ticker": "SZ000759",
+      "name": "中百集团",
+      "pct": 9.96,
+      "concepts": []
+    }
+  ],
+  "hot_concepts": [
+    {
+      "concept": "算力",
+      "leader_count": 148,
+      "active_days": 10,
+      "heat_score": 1480,
+      "leaders": [
+        {
+          "ticker": "SZ000818",
+          "name": "航锦科技",
+          "pct": 10.02,
+          "concepts": [
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ000409",
+          "name": "云鼎科技",
+          "pct": 10,
+          "concepts": [
+            "算力"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "半导体",
+      "leader_count": 82,
+      "active_days": 9,
+      "heat_score": 738,
+      "leaders": []
+    },
+    {
+      "concept": "AI",
+      "leader_count": 69,
+      "active_days": 9,
+      "heat_score": 621,
+      "leaders": []
+    },
+    {
+      "concept": "电子",
+      "leader_count": 38,
+      "active_days": 8,
+      "heat_score": 304,
+      "leaders": []
+    },
+    {
+      "concept": "通信",
+      "leader_count": 27,
+      "active_days": 9,
+      "heat_score": 243,
+      "leaders": []
+    },
+    {
+      "concept": "机器人",
+      "leader_count": 39,
+      "active_days": 6,
+      "heat_score": 234,
+      "leaders": []
+    },
+    {
+      "concept": "人形机器人",
+      "leader_count": 36,
+      "active_days": 5,
+      "heat_score": 180,
+      "leaders": []
+    },
+    {
+      "concept": "半导体设备",
+      "leader_count": 35,
+      "active_days": 4,
+      "heat_score": 140,
+      "leaders": []
+    },
+    {
+      "concept": "先进封装",
+      "leader_count": 25,
+      "active_days": 3,
+      "heat_score": 75,
+      "leaders": []
+    },
+    {
+      "concept": "CPO",
+      "leader_count": 21,
+      "active_days": 3,
+      "heat_score": 63,
+      "leaders": []
+    },
+    {
+      "concept": "PCB",
+      "leader_count": 18,
+      "active_days": 3,
+      "heat_score": 54,
+      "leaders": []
+    },
+    {
+      "concept": "汽车零部件",
+      "leader_count": 13,
+      "active_days": 4,
+      "heat_score": 52,
+      "leaders": [
+        {
+          "ticker": "SH603166",
+          "name": "福达股份",
+          "pct": 9.98,
+          "concepts": [
+            "汽车零部件"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "光伏",
+      "leader_count": 7,
+      "active_days": 5,
+      "heat_score": 35,
+      "leaders": []
+    },
+    {
+      "concept": "创新药",
+      "leader_count": 8,
+      "active_days": 4,
+      "heat_score": 32,
+      "leaders": []
+    },
+    {
+      "concept": "消费电子",
+      "leader_count": 7,
+      "active_days": 4,
+      "heat_score": 28,
+      "leaders": []
+    },
+    {
+      "concept": "MLCC",
+      "leader_count": 6,
+      "active_days": 4,
+      "heat_score": 24,
+      "leaders": []
+    },
+    {
+      "concept": "半导体材料",
+      "leader_count": 6,
+      "active_days": 4,
+      "heat_score": 24,
+      "leaders": []
+    },
+    {
+      "concept": "光模块",
+      "leader_count": 7,
+      "active_days": 3,
+      "heat_score": 21,
+      "leaders": []
+    },
+    {
+      "concept": "证券",
+      "leader_count": 4,
+      "active_days": 4,
+      "heat_score": 16,
+      "leaders": [
+        {
+          "ticker": "SZ300766",
+          "name": "每日互动",
+          "pct": 20,
+          "concepts": [
+            "证券"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "存储芯片",
+      "leader_count": 4,
+      "active_days": 4,
+      "heat_score": 16,
+      "leaders": []
+    },
+    {
+      "concept": "元件",
+      "leader_count": 4,
+      "active_days": 4,
+      "heat_score": 16,
+      "leaders": []
+    },
+    {
+      "concept": "电网设备",
+      "leader_count": 5,
+      "active_days": 3,
+      "heat_score": 15,
+      "leaders": [
+        {
+          "ticker": "SH603191",
+          "name": "望变电气",
+          "pct": 10.02,
+          "concepts": [
+            "电网设备"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "军工",
+      "leader_count": 6,
+      "active_days": 2,
+      "heat_score": 12,
+      "leaders": []
+    },
+    {
+      "concept": "电子化学品",
+      "leader_count": 5,
+      "active_days": 2,
+      "heat_score": 10,
+      "leaders": []
+    },
+    {
+      "concept": "商业航天",
+      "leader_count": 5,
+      "active_days": 2,
+      "heat_score": 10,
+      "leaders": []
+    },
+    {
+      "concept": "光学光电子",
+      "leader_count": 3,
+      "active_days": 3,
+      "heat_score": 9,
+      "leaders": []
+    },
+    {
+      "concept": "房地产",
+      "leader_count": 3,
+      "active_days": 3,
+      "heat_score": 9,
+      "leaders": []
+    },
+    {
+      "concept": "计算机",
+      "leader_count": 4,
+      "active_days": 2,
+      "heat_score": 8,
+      "leaders": []
+    },
+    {
+      "concept": "固态电池",
+      "leader_count": 3,
+      "active_days": 2,
+      "heat_score": 6,
+      "leaders": []
+    },
+    {
+      "concept": "白酒",
+      "leader_count": 3,
+      "active_days": 2,
+      "heat_score": 6,
+      "leaders": []
+    },
+    {
+      "concept": "电子特气",
+      "leader_count": 6,
+      "active_days": 1,
+      "heat_score": 6,
+      "leaders": []
+    },
+    {
+      "concept": "新能源",
+      "leader_count": 2,
+      "active_days": 2,
+      "heat_score": 4,
+      "leaders": []
+    },
+    {
+      "concept": "HBM",
+      "leader_count": 4,
+      "active_days": 1,
+      "heat_score": 4,
+      "leaders": []
+    },
+    {
+      "concept": "液冷",
+      "leader_count": 4,
+      "active_days": 1,
+      "heat_score": 4,
+      "leaders": []
+    },
+    {
+      "concept": "小金属",
+      "leader_count": 3,
+      "active_days": 1,
+      "heat_score": 3,
+      "leaders": []
+    },
+    {
+      "concept": "化学制药",
+      "leader_count": 2,
+      "active_days": 1,
+      "heat_score": 2,
+      "leaders": []
+    },
+    {
+      "concept": "汽车整车",
+      "leader_count": 2,
+      "active_days": 1,
+      "heat_score": 2,
+      "leaders": []
+    }
+  ],
+  "catchup_candidates": []
+}
