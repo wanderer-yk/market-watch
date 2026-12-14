@@ -1,0 +1,722 @@
+{
+  "date": "2026-12-14",
+  "lookback_days": 10,
+  "leaders": [
+    {
+      "ticker": "SZ300258",
+      "name": "精锻科技",
+      "pct": 20,
+      "concepts": [
+        "人形机器人",
+        "机器人"
+      ]
+    },
+    {
+      "ticker": "SZ301368",
+      "name": "丰立智能",
+      "pct": 13.66,
+      "concepts": [
+        "人形机器人",
+        "机器人"
+      ]
+    },
+    {
+      "ticker": "SZ300913",
+      "name": "兆龙互连",
+      "pct": 12.36,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ301160",
+      "name": "翔楼新材",
+      "pct": 11.65,
+      "concepts": [
+        "人形机器人",
+        "机器人"
+      ]
+    },
+    {
+      "ticker": "SZ002467",
+      "name": "二六三",
+      "pct": 10.08,
+      "concepts": [
+        "通信",
+        "AI",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH600376",
+      "name": "首开股份",
+      "pct": 10.08,
+      "concepts": []
+    },
+    {
+      "ticker": "SH600223",
+      "name": "福瑞达",
+      "pct": 10.05,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ001201",
+      "name": "东瑞股份",
+      "pct": 10.02,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ001212",
+      "name": "中旗新材",
+      "pct": 10.02,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ002838",
+      "name": "道恩股份",
+      "pct": 10.01,
+      "concepts": [
+        "人形机器人",
+        "机器人"
+      ]
+    },
+    {
+      "ticker": "SH600475",
+      "name": "华光环能",
+      "pct": 10.01,
+      "concepts": [
+        "电网设备"
+      ]
+    },
+    {
+      "ticker": "SZ002010",
+      "name": "传化智联",
+      "pct": 10,
+      "concepts": [
+        "AI"
+      ]
+    },
+    {
+      "ticker": "SZ002364",
+      "name": "中恒电气",
+      "pct": 10,
+      "concepts": [
+        "AI"
+      ]
+    },
+    {
+      "ticker": "SH603191",
+      "name": "望变电气",
+      "pct": 10,
+      "concepts": [
+        "电网设备"
+      ]
+    },
+    {
+      "ticker": "SH603667",
+      "name": "五洲新春",
+      "pct": 10,
+      "concepts": [
+        "人形机器人",
+        "机器人"
+      ]
+    },
+    {
+      "ticker": "SH605099",
+      "name": "共创草坪",
+      "pct": 9.99,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ000409",
+      "name": "云鼎科技",
+      "pct": 9.98,
+      "concepts": [
+        "AI",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SZ000818",
+      "name": "航锦科技",
+      "pct": 9.98,
+      "concepts": [
+        "AI",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SZ001896",
+      "name": "豫能控股",
+      "pct": 9.98,
+      "concepts": [
+        "电网设备"
+      ]
+    },
+    {
+      "ticker": "SH600821",
+      "name": "金开新能",
+      "pct": 9.98,
+      "concepts": [
+        "电网设备"
+      ]
+    },
+    {
+      "ticker": "SH601633",
+      "name": "长城汽车",
+      "pct": 9.98,
+      "concepts": [
+        "汽车整车"
+      ]
+    },
+    {
+      "ticker": "SZ000533",
+      "name": "顺钠股份",
+      "pct": 9.97,
+      "concepts": [
+        "电网设备"
+      ]
+    },
+    {
+      "ticker": "SH600126",
+      "name": "杭钢股份",
+      "pct": 9.97,
+      "concepts": [
+        "AI",
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SH600173",
+      "name": "卧龙新能",
+      "pct": 9.96,
+      "concepts": [
+        "电网设备"
+      ]
+    },
+    {
+      "ticker": "SH600797",
+      "name": "浙大网新",
+      "pct": 9.96,
+      "concepts": [
+        "算力"
+      ]
+    },
+    {
+      "ticker": "SZ000572",
+      "name": "海马汽车",
+      "pct": 9.93,
+      "concepts": [
+        "汽车整车"
+      ]
+    }
+  ],
+  "hot_concepts": [
+    {
+      "concept": "算力",
+      "leader_count": 79,
+      "active_days": 10,
+      "heat_score": 790,
+      "leaders": [
+        {
+          "ticker": "SZ002467",
+          "name": "二六三",
+          "pct": 10.08,
+          "concepts": [
+            "通信",
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ000409",
+          "name": "云鼎科技",
+          "pct": 9.98,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ000818",
+          "name": "航锦科技",
+          "pct": 9.98,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH600126",
+          "name": "杭钢股份",
+          "pct": 9.97,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH600797",
+          "name": "浙大网新",
+          "pct": 9.96,
+          "concepts": [
+            "算力"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "AI",
+      "leader_count": 65,
+      "active_days": 9,
+      "heat_score": 585,
+      "leaders": [
+        {
+          "ticker": "SZ002467",
+          "name": "二六三",
+          "pct": 10.08,
+          "concepts": [
+            "通信",
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ002010",
+          "name": "传化智联",
+          "pct": 10,
+          "concepts": [
+            "AI"
+          ]
+        },
+        {
+          "ticker": "SZ002364",
+          "name": "中恒电气",
+          "pct": 10,
+          "concepts": [
+            "AI"
+          ]
+        },
+        {
+          "ticker": "SZ000409",
+          "name": "云鼎科技",
+          "pct": 9.98,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SZ000818",
+          "name": "航锦科技",
+          "pct": 9.98,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        },
+        {
+          "ticker": "SH600126",
+          "name": "杭钢股份",
+          "pct": 9.97,
+          "concepts": [
+            "AI",
+            "算力"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "半导体",
+      "leader_count": 32,
+      "active_days": 8,
+      "heat_score": 256,
+      "leaders": []
+    },
+    {
+      "concept": "机器人",
+      "leader_count": 41,
+      "active_days": 6,
+      "heat_score": 246,
+      "leaders": [
+        {
+          "ticker": "SZ300258",
+          "name": "精锻科技",
+          "pct": 20,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        },
+        {
+          "ticker": "SZ301368",
+          "name": "丰立智能",
+          "pct": 13.66,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        },
+        {
+          "ticker": "SZ301160",
+          "name": "翔楼新材",
+          "pct": 11.65,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        },
+        {
+          "ticker": "SZ002838",
+          "name": "道恩股份",
+          "pct": 10.01,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        },
+        {
+          "ticker": "SH603667",
+          "name": "五洲新春",
+          "pct": 10,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "通信",
+      "leader_count": 24,
+      "active_days": 9,
+      "heat_score": 216,
+      "leaders": [
+        {
+          "ticker": "SZ002467",
+          "name": "二六三",
+          "pct": 10.08,
+          "concepts": [
+            "通信",
+            "AI",
+            "算力"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "电子",
+      "leader_count": 29,
+      "active_days": 7,
+      "heat_score": 203,
+      "leaders": []
+    },
+    {
+      "concept": "人形机器人",
+      "leader_count": 39,
+      "active_days": 5,
+      "heat_score": 195,
+      "leaders": [
+        {
+          "ticker": "SZ300258",
+          "name": "精锻科技",
+          "pct": 20,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        },
+        {
+          "ticker": "SZ301368",
+          "name": "丰立智能",
+          "pct": 13.66,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        },
+        {
+          "ticker": "SZ301160",
+          "name": "翔楼新材",
+          "pct": 11.65,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        },
+        {
+          "ticker": "SZ002838",
+          "name": "道恩股份",
+          "pct": 10.01,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        },
+        {
+          "ticker": "SH603667",
+          "name": "五洲新春",
+          "pct": 10,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "CPO",
+      "leader_count": 21,
+      "active_days": 3,
+      "heat_score": 63,
+      "leaders": []
+    },
+    {
+      "concept": "半导体设备",
+      "leader_count": 15,
+      "active_days": 3,
+      "heat_score": 45,
+      "leaders": []
+    },
+    {
+      "concept": "电网设备",
+      "leader_count": 11,
+      "active_days": 4,
+      "heat_score": 44,
+      "leaders": [
+        {
+          "ticker": "SH600475",
+          "name": "华光环能",
+          "pct": 10.01,
+          "concepts": [
+            "电网设备"
+          ]
+        },
+        {
+          "ticker": "SH603191",
+          "name": "望变电气",
+          "pct": 10,
+          "concepts": [
+            "电网设备"
+          ]
+        },
+        {
+          "ticker": "SZ001896",
+          "name": "豫能控股",
+          "pct": 9.98,
+          "concepts": [
+            "电网设备"
+          ]
+        },
+        {
+          "ticker": "SH600821",
+          "name": "金开新能",
+          "pct": 9.98,
+          "concepts": [
+            "电网设备"
+          ]
+        },
+        {
+          "ticker": "SZ000533",
+          "name": "顺钠股份",
+          "pct": 9.97,
+          "concepts": [
+            "电网设备"
+          ]
+        },
+        {
+          "ticker": "SH600173",
+          "name": "卧龙新能",
+          "pct": 9.96,
+          "concepts": [
+            "电网设备"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "汽车零部件",
+      "leader_count": 12,
+      "active_days": 3,
+      "heat_score": 36,
+      "leaders": []
+    },
+    {
+      "concept": "PCB",
+      "leader_count": 17,
+      "active_days": 2,
+      "heat_score": 34,
+      "leaders": []
+    },
+    {
+      "concept": "创新药",
+      "leader_count": 8,
+      "active_days": 4,
+      "heat_score": 32,
+      "leaders": []
+    },
+    {
+      "concept": "光伏",
+      "leader_count": 6,
+      "active_days": 4,
+      "heat_score": 24,
+      "leaders": []
+    },
+    {
+      "concept": "消费电子",
+      "leader_count": 5,
+      "active_days": 3,
+      "heat_score": 15,
+      "leaders": []
+    },
+    {
+      "concept": "半导体材料",
+      "leader_count": 5,
+      "active_days": 3,
+      "heat_score": 15,
+      "leaders": []
+    },
+    {
+      "concept": "军工",
+      "leader_count": 6,
+      "active_days": 2,
+      "heat_score": 12,
+      "leaders": []
+    },
+    {
+      "concept": "MLCC",
+      "leader_count": 4,
+      "active_days": 3,
+      "heat_score": 12,
+      "leaders": []
+    },
+    {
+      "concept": "先进封装",
+      "leader_count": 5,
+      "active_days": 2,
+      "heat_score": 10,
+      "leaders": []
+    },
+    {
+      "concept": "商业航天",
+      "leader_count": 5,
+      "active_days": 2,
+      "heat_score": 10,
+      "leaders": []
+    },
+    {
+      "concept": "元件",
+      "leader_count": 3,
+      "active_days": 3,
+      "heat_score": 9,
+      "leaders": []
+    },
+    {
+      "concept": "房地产",
+      "leader_count": 3,
+      "active_days": 3,
+      "heat_score": 9,
+      "leaders": []
+    },
+    {
+      "concept": "存储芯片",
+      "leader_count": 3,
+      "active_days": 3,
+      "heat_score": 9,
+      "leaders": []
+    },
+    {
+      "concept": "证券",
+      "leader_count": 3,
+      "active_days": 3,
+      "heat_score": 9,
+      "leaders": []
+    },
+    {
+      "concept": "光模块",
+      "leader_count": 4,
+      "active_days": 2,
+      "heat_score": 8,
+      "leaders": []
+    },
+    {
+      "concept": "计算机",
+      "leader_count": 4,
+      "active_days": 2,
+      "heat_score": 8,
+      "leaders": []
+    },
+    {
+      "concept": "汽车整车",
+      "leader_count": 4,
+      "active_days": 2,
+      "heat_score": 8,
+      "leaders": [
+        {
+          "ticker": "SH601633",
+          "name": "长城汽车",
+          "pct": 9.98,
+          "concepts": [
+            "汽车整车"
+          ]
+        },
+        {
+          "ticker": "SZ000572",
+          "name": "海马汽车",
+          "pct": 9.93,
+          "concepts": [
+            "汽车整车"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "白酒",
+      "leader_count": 3,
+      "active_days": 2,
+      "heat_score": 6,
+      "leaders": []
+    },
+    {
+      "concept": "电子特气",
+      "leader_count": 6,
+      "active_days": 1,
+      "heat_score": 6,
+      "leaders": []
+    },
+    {
+      "concept": "光学光电子",
+      "leader_count": 2,
+      "active_days": 2,
+      "heat_score": 4,
+      "leaders": []
+    },
+    {
+      "concept": "液冷",
+      "leader_count": 4,
+      "active_days": 1,
+      "heat_score": 4,
+      "leaders": []
+    },
+    {
+      "concept": "小金属",
+      "leader_count": 3,
+      "active_days": 1,
+      "heat_score": 3,
+      "leaders": []
+    },
+    {
+      "concept": "固态电池",
+      "leader_count": 2,
+      "active_days": 1,
+      "heat_score": 2,
+      "leaders": []
+    },
+    {
+      "concept": "化学制药",
+      "leader_count": 2,
+      "active_days": 1,
+      "heat_score": 2,
+      "leaders": []
+    }
+  ],
+  "catchup_candidates": []
+}
