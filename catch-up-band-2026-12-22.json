@@ -1,0 +1,350 @@
+{
+  "date": "2026-12-22",
+  "lookback_days": 10,
+  "leaders": [
+    {
+      "ticker": "SZ301277",
+      "name": "新天地",
+      "pct": 13.58,
+      "concepts": [
+        "化学制药",
+        "创新药"
+      ]
+    },
+    {
+      "ticker": "SZ301368",
+      "name": "丰立智能",
+      "pct": 11.34,
+      "concepts": [
+        "人形机器人",
+        "机器人"
+      ]
+    },
+    {
+      "ticker": "SZ002366",
+      "name": "融发核电",
+      "pct": 10.06,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ002406",
+      "name": "远东传动",
+      "pct": 10.06,
+      "concepts": [
+        "汽车零部件",
+        "人形机器人",
+        "机器人",
+        "AI"
+      ]
+    },
+    {
+      "ticker": "SH603069",
+      "name": "海汽集团",
+      "pct": 10.04,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ000908",
+      "name": "石药景峰",
+      "pct": 10.02,
+      "concepts": [
+        "创新药"
+      ]
+    },
+    {
+      "ticker": "SZ003026",
+      "name": "中晶科技",
+      "pct": 10.01,
+      "concepts": [
+        "半导体材料",
+        "半导体"
+      ]
+    },
+    {
+      "ticker": "SZ002338",
+      "name": "奥普光电",
+      "pct": 9.99,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ000795",
+      "name": "英洛华",
+      "pct": 9.95,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ000796",
+      "name": "凯撒旅业",
+      "pct": 9.95,
+      "concepts": []
+    }
+  ],
+  "hot_concepts": [
+    {
+      "concept": "AI",
+      "leader_count": 51,
+      "active_days": 8,
+      "heat_score": 408,
+      "leaders": [
+        {
+          "ticker": "SZ002406",
+          "name": "远东传动",
+          "pct": 10.06,
+          "concepts": [
+            "汽车零部件",
+            "人形机器人",
+            "机器人",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "机器人",
+      "leader_count": 40,
+      "active_days": 10,
+      "heat_score": 400,
+      "leaders": [
+        {
+          "ticker": "SZ301368",
+          "name": "丰立智能",
+          "pct": 11.34,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        },
+        {
+          "ticker": "SZ002406",
+          "name": "远东传动",
+          "pct": 10.06,
+          "concepts": [
+            "汽车零部件",
+            "人形机器人",
+            "机器人",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "人形机器人",
+      "leader_count": 37,
+      "active_days": 9,
+      "heat_score": 333,
+      "leaders": [
+        {
+          "ticker": "SZ301368",
+          "name": "丰立智能",
+          "pct": 11.34,
+          "concepts": [
+            "人形机器人",
+            "机器人"
+          ]
+        },
+        {
+          "ticker": "SZ002406",
+          "name": "远东传动",
+          "pct": 10.06,
+          "concepts": [
+            "汽车零部件",
+            "人形机器人",
+            "机器人",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "半导体",
+      "leader_count": 18,
+      "active_days": 7,
+      "heat_score": 126,
+      "leaders": [
+        {
+          "ticker": "SZ003026",
+          "name": "中晶科技",
+          "pct": 10.01,
+          "concepts": [
+            "半导体材料",
+            "半导体"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "算力",
+      "leader_count": 18,
+      "active_days": 7,
+      "heat_score": 126,
+      "leaders": []
+    },
+    {
+      "concept": "汽车零部件",
+      "leader_count": 11,
+      "active_days": 7,
+      "heat_score": 77,
+      "leaders": [
+        {
+          "ticker": "SZ002406",
+          "name": "远东传动",
+          "pct": 10.06,
+          "concepts": [
+            "汽车零部件",
+            "人形机器人",
+            "机器人",
+            "AI"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "通信",
+      "leader_count": 10,
+      "active_days": 7,
+      "heat_score": 70,
+      "leaders": []
+    },
+    {
+      "concept": "电网设备",
+      "leader_count": 12,
+      "active_days": 5,
+      "heat_score": 60,
+      "leaders": []
+    },
+    {
+      "concept": "电子",
+      "leader_count": 8,
+      "active_days": 6,
+      "heat_score": 48,
+      "leaders": []
+    },
+    {
+      "concept": "半导体设备",
+      "leader_count": 11,
+      "active_days": 4,
+      "heat_score": 44,
+      "leaders": []
+    },
+    {
+      "concept": "军工",
+      "leader_count": 12,
+      "active_days": 2,
+      "heat_score": 24,
+      "leaders": []
+    },
+    {
+      "concept": "创新药",
+      "leader_count": 5,
+      "active_days": 4,
+      "heat_score": 20,
+      "leaders": [
+        {
+          "ticker": "SZ301277",
+          "name": "新天地",
+          "pct": 13.58,
+          "concepts": [
+            "化学制药",
+            "创新药"
+          ]
+        },
+        {
+          "ticker": "SZ000908",
+          "name": "石药景峰",
+          "pct": 10.02,
+          "concepts": [
+            "创新药"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "光伏",
+      "leader_count": 4,
+      "active_days": 4,
+      "heat_score": 16,
+      "leaders": []
+    },
+    {
+      "concept": "汽车整车",
+      "leader_count": 5,
+      "active_days": 3,
+      "heat_score": 15,
+      "leaders": []
+    },
+    {
+      "concept": "商业航天",
+      "leader_count": 6,
+      "active_days": 2,
+      "heat_score": 12,
+      "leaders": []
+    },
+    {
+      "concept": "消费电子",
+      "leader_count": 3,
+      "active_days": 2,
+      "heat_score": 6,
+      "leaders": []
+    },
+    {
+      "concept": "存储芯片",
+      "leader_count": 2,
+      "active_days": 2,
+      "heat_score": 4,
+      "leaders": []
+    },
+    {
+      "concept": "半导体材料",
+      "leader_count": 2,
+      "active_days": 2,
+      "heat_score": 4,
+      "leaders": [
+        {
+          "ticker": "SZ003026",
+          "name": "中晶科技",
+          "pct": 10.01,
+          "concepts": [
+            "半导体材料",
+            "半导体"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "证券",
+      "leader_count": 2,
+      "active_days": 2,
+      "heat_score": 4,
+      "leaders": []
+    },
+    {
+      "concept": "先进封装",
+      "leader_count": 3,
+      "active_days": 1,
+      "heat_score": 3,
+      "leaders": []
+    },
+    {
+      "concept": "白酒",
+      "leader_count": 2,
+      "active_days": 1,
+      "heat_score": 2,
+      "leaders": []
+    },
+    {
+      "concept": "固态电池",
+      "leader_count": 2,
+      "active_days": 1,
+      "heat_score": 2,
+      "leaders": []
+    },
+    {
+      "concept": "银行",
+      "leader_count": 2,
+      "active_days": 1,
+      "heat_score": 2,
+      "leaders": []
+    }
+  ],
+  "catchup_candidates": []
+}
