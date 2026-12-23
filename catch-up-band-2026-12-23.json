@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-23",
+  "lookback_days": 10,
+  "leaders": [
+    {
+      "ticker": "SZ301193",
+      "name": "家联科技",
+      "pct": 14.58,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ000795",
+      "name": "英洛华",
+      "pct": 10.03,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ002017",
+      "name": "东信和平",
+      "pct": 10.03,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ002104",
+      "name": "恒宝股份",
+      "pct": 10.01,
+      "concepts": []
+    },
+    {
+      "ticker": "SZ002584",
+      "name": "西陇科学",
+      "pct": 10,
+      "concepts": [
+        "半导体设备",
+        "电子化学品",
+        "半导体",
+        "电子"
+      ]
+    }
+  ],
+  "hot_concepts": [
+    {
+      "concept": "AI",
+      "leader_count": 44,
+      "active_days": 7,
+      "heat_score": 308,
+      "leaders": []
+    },
+    {
+      "concept": "机器人",
+      "leader_count": 34,
+      "active_days": 9,
+      "heat_score": 306,
+      "leaders": []
+    },
+    {
+      "concept": "人形机器人",
+      "leader_count": 32,
+      "active_days": 8,
+      "heat_score": 256,
+      "leaders": []
+    },
+    {
+      "concept": "半导体",
+      "leader_count": 15,
+      "active_days": 7,
+      "heat_score": 105,
+      "leaders": [
+        {
+          "ticker": "SZ002584",
+          "name": "西陇科学",
+          "pct": 10,
+          "concepts": [
+            "半导体设备",
+            "电子化学品",
+            "半导体",
+            "电子"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "算力",
+      "leader_count": 16,
+      "active_days": 6,
+      "heat_score": 96,
+      "leaders": []
+    },
+    {
+      "concept": "电子",
+      "leader_count": 9,
+      "active_days": 7,
+      "heat_score": 63,
+      "leaders": [
+        {
+          "ticker": "SZ002584",
+          "name": "西陇科学",
+          "pct": 10,
+          "concepts": [
+            "半导体设备",
+            "电子化学品",
+            "半导体",
+            "电子"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "电网设备",
+      "leader_count": 12,
+      "active_days": 5,
+      "heat_score": 60,
+      "leaders": []
+    },
+    {
+      "concept": "半导体设备",
+      "leader_count": 12,
+      "active_days": 5,
+      "heat_score": 60,
+      "leaders": [
+        {
+          "ticker": "SZ002584",
+          "name": "西陇科学",
+          "pct": 10,
+          "concepts": [
+            "半导体设备",
+            "电子化学品",
+            "半导体",
+            "电子"
+          ]
+        }
+      ]
+    },
+    {
+      "concept": "汽车零部件",
+      "leader_count": 8,
+      "active_days": 6,
+      "heat_score": 48,
+      "leaders": []
+    },
+    {
+      "concept": "通信",
+      "leader_count": 7,
+      "active_days": 6,
+      "heat_score": 42,
+      "leaders": []
+    },
+    {
+      "concept": "创新药",
+      "leader_count": 4,
+      "active_days": 3,
+      "heat_score": 12,
+      "leaders": []
+    },
+    {
+      "concept": "光伏",
+      "leader_count": 3,
+      "active_days": 3,
+      "heat_score": 9,
+      "leaders": []
+    },
+    {
+      "concept": "军工",
+      "leader_count": 8,
+      "active_days": 1,
+      "heat_score": 8,
+      "leaders": []
+    },
+    {
+      "concept": "汽车整车",
+      "leader_count": 3,
+      "active_days": 2,
+      "heat_score": 6,
+      "leaders": []
+    },
+    {
+      "concept": "消费电子",
+      "leader_count": 3,
+      "active_days": 2,
+      "heat_score": 6,
+      "leaders": []
+    },
+    {
+      "concept": "证券",
+      "leader_count": 2,
+      "active_days": 2,
+      "heat_score": 4,
+      "leaders": []
+    },
+    {
+      "concept": "白酒",
+      "leader_count": 2,
+      "active_days": 1,
+      "heat_score": 2,
+      "leaders": []
+    },
+    {
+      "concept": "固态电池",
+      "leader_count": 2,
+      "active_days": 1,
+      "heat_score": 2,
+      "leaders": []
+    },
+    {
+      "concept": "商业航天",
+      "leader_count": 2,
+      "active_days": 1,
+      "heat_score": 2,
+      "leaders": []
+    },
+    {
+      "concept": "银行",
+      "leader_count": 2,
+      "active_days": 1,
+      "heat_score": 2,
+      "leaders": []
+    }
+  ],
+  "catchup_candidates": []
+}
